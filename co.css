@@ -1,0 +1,143 @@
+:root{
+	--maincolor:#457E6B;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	background:#F3EAE3;
+}
+.con{
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+	transform:translate(0px,50%);
+	background:white;
+    width: 46rem;
+    height: 35rem;
+    border-radius: 5px;
+}
+.ro{
+	display:contents;
+}
+ .im{
+    border: 0px;
+    border-radius: 5px 0px 0px 5px;
+    width: 24rem;
+    margin: 0px 14px 0px -33px;
+    padding: 0px;
+    height: 35rem;
+    background-image: url(r.jpg);
+    background-size: cover;
+}
+img.kl{
+	height: 35rem;
+    border-radius: 5px 0px 0px 5px;
+}
+.pa{
+	padding:0px;
+	width:23rem;
+}
+.lead{
+	font-size:16px;
+	margin-bottom:0px;
+	
+}
+p{
+	margin-bottom:0px;
+	
+}
+.p1{
+	color:#A4A7B0;
+	font-size:13px;
+	margin-bottom:10px;
+    letter-spacing:5px;	
+	font-variant: all-small-caps;
+}
+p.p2{
+    font-weight: bolder;
+    font-size: 35px;
+    line-height: 27px;
+    margin-bottom: 15px;
+	font-family: ui-serif;
+	line-height:30px
+}
+p.lead.p3{
+    color: #A4A7B0;
+    font-size: 13px;
+    line-height: 20px;
+    margin-bottom: 20px;
+}
+p.p4{
+	color: #457E6B;
+    font-weight: bold;
+    font-size: 25px;
+}
+.be::before{
+	content:"$";
+}
+.be::after{
+	content:"$169.99";
+    font-size: 10px;
+    margin-left: 20px;
+    color: #A4A7B0;
+    text-decoration: line-through;
+}
+a{
+	color: white;
+    text-decoration: none;
+    font-size: 12px;
+	margin-left:10px;
+}
+a:hover, a:visited{
+	color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+.bn{
+	background-color: var(--maincolor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-color: transparent;
+    margin-top: 20px;
+	width:22rem;
+}
+div.bn:hover{
+	background-color:#1A4031;
+}
+@media (max-width:400px){
+	.ro{
+		display:block;
+	}
+	.con{
+    height: auto;
+    width: 27rem;
+    position: absolute;
+	top:-20rem;
+	}
+	.im{
+		    background-image: url(n.jpg);
+    background-size: contain;
+    width: 27rem;
+    height: 20rem;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+	margin:0px;
+	}
+	p{
+    margin: 1px 0px -35px 30px;
+	}
+	p.p2{
+    font-size: 26px;
+    font-weight: 900;
+	}
+	.bn{
+		    margin: 10px 0px 13px 25px;
+	}
+}
+
+	
